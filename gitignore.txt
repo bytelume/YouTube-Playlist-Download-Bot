@@ -1,0 +1,10 @@
+.env
+cookies.txt
+cookies.txt.*
+temp_cookies_*.txt
+bot_database.db*
+bot.log
+downloads/
+__pycache__/
+*.pyc
+.pytest_cache/
